@@ -1,0 +1,5 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"C1","1","0.1uF","","","","Capacitor_SMD:C_0603_1608Metric","~"
+"J1","1","Conn_01x04_Pin","","","","Connector_Wire:SolderWire-0.1sqmm_1x04_P3.6mm_D0.4mm_OD1mm","~"
+"R1,R2","2","4.7k","","","","Resistor_SMD:R_0603_1608Metric","~"
+"U1","1","LSM6DS3","","","","Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y","https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf"
