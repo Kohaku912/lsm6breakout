@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 0.95,
+          "width": 0.8
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -226,20 +226,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "power_pin_not_driven|1257300|1104900|f2458a3a-5c71-4119-a42a-d24f217d863c|00000000-0000-0000-0000-000000000000|/6f9d5c50-657b-4b3f-a749-075bbc0b08c1|/6f9d5c50-657b-4b3f-a749-075bbc0b08c1|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1257300|800100|5e461eed-1a22-4cdc-bb3b-81791f76916a|00000000-0000-0000-0000-000000000000|/6f9d5c50-657b-4b3f-a749-075bbc0b08c1|/6f9d5c50-657b-4b3f-a749-075bbc0b08c1|",
-        ""
-      ],
-      [
-        "power_pin_not_driven|1282700|800100|7f84a94e-841d-47eb-bb2f-09153923ef21|00000000-0000-0000-0000-000000000000|/6f9d5c50-657b-4b3f-a749-075bbc0b08c1|/6f9d5c50-657b-4b3f-a749-075bbc0b08c1|",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
